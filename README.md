@@ -1,10 +1,10 @@
 # Induction Report 
-Name= Harmanjot Singh 
-Branch= Electrical engineering 
-Phone number= 8872401922
+Name= Harmanjot Singh (endl)
+Branch= Electrical engineering (endl)
+Phone number= 8872401922(endl)
 Email= hs3093146@gmail.com 
-Father name= Gurpal singh
-Institute= Guru Nanak Dev Engineering College (Ludhiana)
+Father name= Gurpal singh(endl)
+Institute= Guru Nanak Dev Engineering College (Ludhiana)(endl)
 ![1000011013](https://github.com/user-attachments/assets/1cc7aaa3-cc9f-4d81-bfa6-0cdbd8a15bc8)
 
 Routine of first day (1 august)
