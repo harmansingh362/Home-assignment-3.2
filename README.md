@@ -7,6 +7,19 @@ Father name= Gurpal singh
 Institute= Guru Nanak Dev Engineering College (Ludhiana)
 ![1000011013](https://github.com/user-attachments/assets/1cc7aaa3-cc9f-4d81-bfa6-0cdbd8a15bc8)
 
+I was quite excited to visit Guru Nanak Dev Engineering College for the first time and today was the day I was waiting for. My first day in gndec. So I reached the college at 8.30 sharp. I felt like the whole college welcomed all of us with warmth, love and an inspiration that will remain in all of us forever. 
+
+The day started with a spiritual and peaceful ‘Paath and Kirtan’ at the Gurudwara Sahib of the College giving the best start for the journey of the students coming ahead. 
+
+After this the formal ceremony was held in the auditorium where all the students of branches like Mechanical, Electrical, Civil, Electronics, Robotics and AI and Bvoc were introduced to the legacy and great history of this college.
+
+After this the respected principal of our school Dr. Sehajpal Singh told us about the academic excellence of gndec and moreover the achievement of students of gndec while they were persuing their courses.
+
+Then the chief guest of the event S. Maheshinder Singh Grewal, Ex- Cabinet Minister and the  Trustee of Nankana Sahib Education Trust, motivated the new batch of students with his words on discipline, purpose and the vision of founding of the College.
+
+After the most formal and pleasant welcome all the students headed towards their departments for meeting and exploration of the labs classroom and the facilities of the College. 
+It was a day full of inspiration, motivation, tradition and a step towards being a part of this great college. 
+
 Routine of first day (1 august)
 
 The day started with a lecture on the topic 'Universal Human Values' by Priya Darshni mam at 9:00 in the morning. As always, mam was gentle and humble in her tone. Then she started the lecture on the topic UHV. Mam asked us what is the difference between happiness and excitement. Like. Whatever we do in hope to get happiness is giving us only excitement not happiness in real meanings. Mam told us a simple thing that there is nothing like getting stressed or depressed due to overthinking. The thing is that we are thinking too much but the thoughts are not matching our actions and that's why we are getting stressed. Mam explained it with such a great example that the main motive of the clothes is to cover  and protect our body from heat and cold. The average human doesn't need too much or fancy clothes for himself to protect his body but under the influence of the world man is consuming too much from nature just to look fashionable so that he gets compliments which only gives man excitement not happiness in real matters. Her words made a great impact on our minds that we  only say that we want to save the environment but when it comes to taking actions we do the totally opposite. After that it was the time for an introduction with Dr. Arvind Dhingra sir. Sir came to the stage and he was full of energy and humour. He talked to some students who had some questions to ask and it was a great time talking to him. After that it was time for a break. After the break it was the English proficiency test. The test was easy and it contained some topics of grammar like transformation of sentences and reading skills like paragraph writing and writing skills like application and email writing. After that it was time for the maths proficiency test. It was a bit difficult as it contained some topics from 10th standard but I finally made the ends meet. After the maths test the day at the college was over and it was time to go back home. ![1000011010](https://github.com/user-attachments/assets/20dcca8f-f285-4eaf-8f3a-5708a7f58285)
